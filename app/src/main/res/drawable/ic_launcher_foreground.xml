@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Keyboard body -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M24,36 h60 a6,6 0 0 1 6,6 v26 a6,6 0 0 1 -6,6 h-60 a6,6 0 0 1 -6,-6 v-26 a6,6 0 0 1 6,-6 z" />
+    <!-- Top key row -->
+    <path android:fillColor="#0B1120" android:pathData="M24,42 h8 v7 h-8 z" />
+    <path android:fillColor="#0B1120" android:pathData="M35,42 h8 v7 h-8 z" />
+    <path android:fillColor="#0B1120" android:pathData="M46,42 h8 v7 h-8 z" />
+    <path android:fillColor="#0B1120" android:pathData="M57,42 h8 v7 h-8 z" />
+    <path android:fillColor="#0B1120" android:pathData="M68,42 h8 v7 h-8 z" />
+    <path android:fillColor="#0B1120" android:pathData="M79,42 h5 v7 h-5 z" />
+    <!-- Mid key row -->
+    <path android:fillColor="#0B1120" android:pathData="M24,52 h11 v7 h-11 z" />
+    <path android:fillColor="#0B1120" android:pathData="M38,52 h8 v7 h-8 z" />
+    <path android:fillColor="#0B1120" android:pathData="M49,52 h8 v7 h-8 z" />
+    <path android:fillColor="#0B1120" android:pathData="M60,52 h8 v7 h-8 z" />
+    <path android:fillColor="#0B1120" android:pathData="M71,52 h13 v7 h-13 z" />
+    <!-- Spacebar row -->
+    <path android:fillColor="#0B1120" android:pathData="M24,62 h10 v6 h-10 z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M37,62 h34 v6 h-34 z" />
+    <path android:fillColor="#0B1120" android:pathData="M74,62 h10 v6 h-10 z" />
+</vector>

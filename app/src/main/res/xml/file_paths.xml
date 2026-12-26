@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <cache-path name="stickers_cache" path="stickers/" />
+    <files-path name="custom_stickers" path="custom_stickers/" />
+    <files-path name="theme_bg" path="theme_bg/" />
+</paths>

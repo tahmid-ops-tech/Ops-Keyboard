@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.OpsKeyboard" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/ops_primary</item>
+        <item name="colorSecondary">@color/ops_accent</item>
+        <item name="android:windowBackground">@color/ops_bg_dark</item>
+        <item name="android:statusBarColor">@color/ops_bg_dark</item>
+        <item name="android:navigationBarColor">@color/ops_bg_dark</item>
+    </style>
+</resources>

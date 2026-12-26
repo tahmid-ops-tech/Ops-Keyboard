@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ops-Keyboard</string>
+    <string name="title_custom_stickers">Custom Stickers</string>
+    <string name="title_theme_studio">Theme Studio</string>
+    <string name="title_languages">Languages</string>
+    <string name="subtype_en_us">English (US)</string>
+    <string name="subtype_bn_bd">বাংলা (Bangla)</string>
+    <string name="subtype_hi_in">हिन्दी (Hindi)</string>
+    <string name="subtype_ar">العربية (Arabic)</string>
+</resources>
